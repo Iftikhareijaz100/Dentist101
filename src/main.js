@@ -75,13 +75,16 @@ const motion = async () => {
   }, { passive: true });
 
   // headline words (split at build time) rise out of a mask
-  $$(".split").forEach((h) => gsap.set($$("i", h), { yPercent: 118, rotate: 6 }));
-  whenSeen($$(".split"), (h) => gsap.to($$("i", h), { yPercent: 0, rotate: 0, duration: 0.95, ease: "power4.out", stagger: 0.05 }), "0px 0px -12% 0px");
+  const below = (e) => e.getBoundingClientRect().top > innerHeight * 0.92;
+  const splits = $$(".split").filter(below);
+  splits.forEach((h) => gsap.set($$("i", h), { yPercent: 118, rotate: 6 }));
+  whenSeen(splits, (h) => gsap.to($$("i", h), { yPercent: 0, rotate: 0, duration: 0.95, ease: "power4.out", stagger: 0.05 }), "0px 0px -12% 0px");
   await yieldMain();
 
   // everything marked .rv eases up as it arrives; neighbours in a row arrive one after another
-  gsap.set(".rv", { opacity: 0, y: 46 });
-  whenSeen($$(".rv"), (el, i) => gsap.to(el, { opacity: 1, y: 0, duration: 0.95, ease: "power3.out", delay: i * 0.1, clearProps: "transform,opacity" }), "0px 0px -6% 0px");
+  const rvs = $$(".rv").filter(below);
+  gsap.set(rvs, { opacity: 0, y: 46 });
+  whenSeen(rvs, (el, i) => gsap.to(el, { opacity: 1, y: 0, duration: 0.95, ease: "power3.out", delay: i * 0.1, clearProps: "transform,opacity" }), "0px 0px -6% 0px");
   await yieldMain();
 
   // icons draw themselves
@@ -142,7 +145,14 @@ const motion = async () => {
     }
   }
 };
-"requestIdleCallback" in window ? requestIdleCallback(motion, { timeout: 900 }) : setTimeout(motion, 250);
+// the heavy part (GSAP + smooth scroll) starts on the first touch, scroll or key press, or a few seconds after load,
+// so the first screen is never competing with it for the phone's processor
+{
+  let started = false;
+  const go = () => { if (started) return; started = true; ["pointerdown", "touchstart", "wheel", "keydown", "scroll"].forEach((t) => removeEventListener(t, go)); motion(); };
+  ["pointerdown", "touchstart", "wheel", "keydown", "scroll"].forEach((t) => addEventListener(t, go, { passive: true, once: false }));
+  addEventListener("load", () => setTimeout(go, 4500), { once: true });
+}
 
 /* ---------- FAQ filter ---------- */
 {
