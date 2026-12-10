@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+{{HEAD}}
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body data-page="home">
+<div id="prog" aria-hidden="true"></div>
+{{HEADER}}
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <h1 id="h-hero">{{HERO_H1}}</h1>
+      <p class="lead">Chairside is a small team that sets up and runs the repetitive work in dental clinics in Pakistan: WhatsApp replies, reminders and follow-ups. You do not install or learn anything.</p>
+      <div class="cta">
+        <a class="btn btn-wa pulse mag" href="{{WA}}" rel="noopener" target="_blank">{{WA_ICON}}<span>Chat with us</span></a>
+        <a class="btn btn-line mag" href="#demo">See it working</a>
+      </div>
+
+    </div>
+
+    <div class="scene" id="scene" role="img" aria-label="Animation: a patient asks about the fee for scaling, Chairside prepares a reply, the receptionist approves it. A question about medicine is held for the dentist instead.">
+      <div class="layer"><div class="glow"></div></div>
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(255,255,255,.3)" stroke-width=".4" stroke-dasharray="1.2 2.2"/><circle cx="50" cy="2" r="1.7" fill="#FFD166"/></svg>
+      <svg class="ring r2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(18,194,176,.55)" stroke-width=".5"/><circle cx="50" cy="2" r="2.1" fill="#FF6B57"/></svg>
+      <div class="layer" id="toothWrap" aria-hidden="true">
+        <svg class="tooth" viewBox="0 0 120 112">
+          <defs>
+            <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".65" stop-color="#DDF4F0"/><stop offset="1" stop-color="#9ADBD1"/></linearGradient>
+            <linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <clipPath id="tc"><path d="M60 8C48 8 42 14 30 14C18 14 8 12 6 28C4 42 14 52 16 68C18 84 20 106 30 106C40 106 42 84 50 80C54 78 66 78 70 80C78 84 80 106 90 106C100 106 102 84 104 68C106 52 116 42 114 28C112 12 102 14 90 14C78 14 72 8 60 8Z"/></clipPath>
+          </defs>
+          <path d="M60 8C48 8 42 14 30 14C18 14 8 12 6 28C4 42 14 52 16 68C18 84 20 106 30 106C40 106 42 84 50 80C54 78 66 78 70 80C78 84 80 106 90 106C100 106 102 84 104 68C106 52 116 42 114 28C112 12 102 14 90 14C78 14 72 8 60 8Z" fill="url(#tg)"/>
+          <path d="M24 26c5-5 12-4 17 0" stroke="#8FD3C8" stroke-width="3.4" fill="none" stroke-linecap="round" opacity=".7"/>
+          <g clip-path="url(#tc)"><g class="shine"><rect x="-20" y="-10" width="24" height="140" fill="url(#sg)" transform="skewX(-18)"/></g></g>
+          <circle cx="99" cy="16" r="13" fill="#12C2B0"/><path d="M92.5 16.5l5 5 9-10.5" stroke="#06303A" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <svg class="spark s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="#FFD166"/></svg>
+      <svg class="spark s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="#fff"/></svg>
+      <svg class="spark s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="#12C2B0"/></svg>
+      <svg class="spark s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="#FF6B57"/></svg>
+      <div class="bub b1" aria-hidden="true"><div class="bub-in"><small>Hira, 9:12 pm</small>How much is scaling?</div></div>
+      <div class="bub b2" aria-hidden="true"><div class="bub-in"><small>Reply ready for Sara</small>Scaling is usually Rs 4,000 to 6,000. Shall we book you for tomorrow?<br><span class="okbtn"><span class="a">Approve</span><span class="b">Sent &#10003;</span></span></div></div>
+      <div class="bub b3" aria-hidden="true"><div class="bub-in"><small>Held for the dentist</small>"Which medicine can I take?"</div></div>
+    </div>
+    <ul class="ticks">
+        <li>{{TICK}}Staff approve every message</li>
+        <li>{{TICK}}No medical advice, ever</li>
+        <li>{{TICK}}Set up and run for you</li>
+      </ul>
+  </div>
+</section>
+
+<section class="sec strip p-d" aria-label="Messages a dental clinic answers every day">
+  <div class="track" id="track">{{STRIP}}</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="sec mint p-c" id="problem" aria-labelledby="h-problem">
+  <div class="wrap">
+    <div class="head"><h2 id="h-problem" class="split">Does your front desk sound like this?</h2></div>
+    <div class="quotes">
+      <article class="quote rv"><span class="tag">Before they book</span><q>How much is a root canal?</q><p>Most patients pay themselves, so the fee comes first.</p></article>
+      <article class="quote rv"><span class="tag">Between visits</span><q>Visit two never got booked.</q><p>Root canals and braces need several visits. A missed one goes unnoticed.</p></article>
+      <article class="quote rv"><span class="tag">After closing</span><q>Eleven unread by morning.</q><p>A late message waits until morning. Some patients book elsewhere.</p></article>
+      <article class="quote rv"><span class="tag">At the counter</span><q>Can I move to Saturday?</q><p>Asked while your receptionist is busy at the counter.</p></article>
+    </div>
+  </div>
+</section>
+<section class="sec p-m" id="does" aria-labelledby="h-does">
+  <div class="wrap">
+    <div class="head"><h2 id="h-does" class="split">What we set up for your clinic.</h2><p class="lead rv">Each job starts with your own messages and routines. We build it, test it, and run it.</p></div>
+    <div class="cards">
+      <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#12C2B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M27 15.5a10.5 10.5 0 0 1-15.5 9.2L5 27l2.3-6.2A10.5 10.5 0 1 1 27 15.5z"/><path pathLength="1" d="M11 14h10M11 18h6"/></svg></div><h3>Reply drafts</h3><p>Fees, timings and directions, from your own answer book.</p></article>
+      <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#12C2B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="5" y="7" width="22" height="20" rx="4"/><path pathLength="1" d="M5 13h22M11 4v6M21 4v6M12 20l3 3 5-6"/></svg></div><h3>Appointment reminders</h3><p>A reminder before each booking, after staff approve.</p></article>
+      <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#12C2B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M26 12a10 10 0 0 0-18-3M6 20a10 10 0 0 0 18 3"/><path pathLength="1" d="M8 4v5h5M24 28v-5h-5"/></svg></div><h3>Recalls and follow-ups</h3><p>Check-ups due and unfinished treatments, for patients who agreed.</p></article>
+      <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#FF6B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M16 4l10 4v7c0 6.5-4.3 11-10 13C10.3 26 6 21.5 6 15V8z"/><path pathLength="1" d="M16 11v6M16 21h.01"/></svg></div><h3>Held for the dentist</h3><p>Pain and medicine questions are never answered. They go to the doctor.</p></article>
+      <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#12C2B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle pathLength="1" cx="16" cy="16" r="5"/><path pathLength="1" d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2"/></svg></div><h3>Morning summary</h3><p>Who is waiting and who needs the dentist.</p></article>
+    <article class="card rv"><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#12C2B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 24l7-8 5 4 8-11M20 9h5v5"/></svg></div><h3>Anything else that repeats</h3><p>Reports, follow-ups, lists. Tell us the task your team repeats. We tell you honestly if it can be automated.</p></article></div>
+  </div>
+</section>
+<section class="sec dark p-w" id="demo" aria-labelledby="h-demo">
+  <i class="orb o1" aria-hidden="true"></i><i class="orb o2" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="head"><h2 id="h-demo" class="split">Try the approval desk.</h2><p class="lead rv">Pick a message, edit the reply, approve it. Then try the medicine question.</p></div>
+    <div class="demo rv" id="demoApp">
+      <div>
+        <p class="demo-h" id="inboxLabel">Waiting for a reply</p>
+        <ul class="inbox" aria-labelledby="inboxLabel" id="inbox"></ul>
+      </div>
+      <div class="chat">
+        <div class="chat-head"><span id="chatName">Patient</span><i aria-hidden="true"></i></div>
+        <div class="thread" id="thread" aria-live="polite"></div>
+        <div class="draft" id="draft">
+          <div class="dhead"><span id="draftLabel">Prepared reply</span><span id="draftState">Waiting for you</span></div>
+          <div class="heldbox" id="heldBox" hidden></div>
+          <div class="dtext" id="draftText" role="textbox" aria-multiline="true" aria-readonly="true" aria-label="Prepared reply"></div>
+          <div class="acts">
+            <button class="btn btn-ink" type="button" id="approve">Approve and send</button>
+            <button class="btn btn-soft" type="button" id="edit">Edit</button>
+            <button class="btn btn-soft" type="button" id="reset">Start again</button>
+          </div>
+        </div>
+      </div>
+      <div class="why" id="why"></div>
+    </div>
+    <p class="note">Sample messages only. Nothing is sent anywhere.</p>
+  </div>
+</section>
+<section class="midcta" aria-label="Talk to us"><div class="wrap"><p>Like what you saw? Tell us which task takes your team's time.</p><a class="btn btn-wa mag" href="{{WA}}" rel="noopener" target="_blank">{{WA_ICON}}<span>Chat with us</span></a><small>Free first call. No patient details needed.</small></div></section>
+<section class="sec dark p-w" id="different" aria-labelledby="h-diff">
+  <i class="orb o3" aria-hidden="true"></i><i class="orb o2" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="head"><h2 id="h-diff" class="split">How we work is different.</h2></div>
+    <div class="vs">
+      <div class="vs-col old rv"><h3>The usual way</h3><ul><li>Big promises, little detail</li><li>Software you must learn</li><li>Long contracts, unclear price</li><li>Technical words</li><li>Hard to reach after the sale</li></ul></div>
+      <div class="vs-col new rv"><h3>With Chairside</h3><ul><li>One job first, tested on your own messages</li><li>We set up and run it. Your staff only approve</li><li>Price in writing before you start</li><li>Plain words, in the way you speak</li><li>You message us on WhatsApp, we reply</li></ul></div>
+    </div>
+    <p class="note">We use AI to draft and sort. People approve what reaches your patients. If something will not help your clinic, we say so.</p>
+  </div>
+</section>
+<section class="sec mint p-d" id="how" aria-labelledby="h-how">
+  <div class="wrap how">
+    <div>
+      <div class="head" style="margin-bottom:34px"><h2 id="h-how" class="split">How a message gets answered.</h2>
+        <svg class="smile-draw" viewBox="0 0 300 50" aria-hidden="true"><path id="smile" pathLength="1" d="M6 10Q150 80 294 10"/></svg>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="0"><span class="num">1</span><div><h3>A patient writes to your clinic number.</h3><p>One inbox, already sorted.</p></div></li>
+        <li class="step" data-s="1"><span class="num">2</span><div><h3>Chairside prepares a reply from your answer book.</h3><p>Only from what your dentist approved. Medical questions are held for the doctor.</p></div></li>
+        <li class="step" data-s="2"><span class="num">3</span><div><h3>Your staff approve, edit or hold it.</h3><p>Sent from your clinic's own number. Each message shows who approved it.</p></div></li>
+      </ol>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone"><div class="screen">
+        <div class="screen-top"><span>Hira</span><span>Neem Tree Dental</span></div>
+        <div class="screen-body">
+          <div class="s-layer" data-l="0"><div class="m in">Hello, what is the fee for scaling?<small>9:12 pm</small></div><div class="book"><b>Sorted as</b>Fee question. Your answer book has an answer.</div></div>
+          <div class="s-layer off" data-l="1"><div class="m in">Hello, what is the fee for scaling?<small>9:12 pm</small></div><div class="book"><b>From your answer book</b>Scaling and polishing: Rs 4,000 to Rs 6,000.</div><div class="dcard"><div class="dhead"><span>Prepared reply</span><span>Waiting for staff</span></div><div class="dtext" style="min-height:0">Thank you for asking! Scaling usually costs Rs 4,000 to Rs 6,000. Shall we book you for tomorrow at 7 pm?</div></div></div>
+          <div class="s-layer off" data-l="2"><div class="m in">Hello, what is the fee for scaling?<small>9:12 pm</small></div><div class="m out">Thank you for asking! Scaling usually costs Rs 4,000 to Rs 6,000. Shall we book you for tomorrow at 7 pm?<small>Approved by Sara, 9:13 pm &#10003;&#10003;</small></div><div class="m in">Yes please, 7 pm is good<small>9:15 pm</small></div></div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+<section class="sec p-m" id="safety" aria-labelledby="h-safety">
+  <div class="wrap never">
+    <div>
+      <h2 id="h-safety" class="split">What Chairside will never do.</h2>
+      <p class="lead rv" style="margin-top:20px">Fixed limits for every clinic.</p>
+      <div class="wrong rv"><h3>Where it can still go wrong</h3><ul>
+        <li>A reply can misread a message, so a person approves each one.</li>
+        <li>Out-of-date slots mean wrong suggested times.</li>
+        <li>WhatsApp can reject or pause reminder templates.</li>
+      </ul></div>
+    </div>
+    <ul class="nlist">
+      <li class="rv">{{I_X}}<span><b>Give medical advice</b>Those chats are held for the dentist.</span></li>
+      <li class="rv">{{I_X}}<span><b>Send anything on its own</b>Every message waits for staff approval.</span></li>
+      <li class="rv">{{I_X}}<span><b>Quote a final price</b>Only your dentist's fee ranges, confirmed at the check-up.</span></li>
+      <li class="rv">{{I_X}}<span><b>Message people who did not agree</b>Only patients who agreed are messaged.</span></li>
+      <li class="rv">{{I_X}}<span><b>Promise you results</b>No promise of fewer no-shows or more patients.</span></li>
+      <li class="rv">{{I_X}}<span><b>Replace your receptionist</b>It saves typing, not people.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="sec mint p-w" id="privacy" aria-labelledby="h-privacy">
+  <div class="wrap">
+    <div class="head"><h2 id="h-privacy" class="split">Patient privacy, in plain words.</h2></div>
+    <div class="pgrid">
+      <div class="pc rv">{{I_DOC}}<h3>What is kept</h3><p>Name, phone number, appointment times and message text.</p></div>
+      <div class="pc rv">{{I_USER}}<h3>Who can see it</h3><p>Your staff, each with their own login. We look only with your permission.</p></div>
+      <div class="pc rv">{{I_CLOCK}}<h3>How long it stays</h3><p>Deleted on your schedule, and in writing if you leave.</p></div>
+      <div class="pc rv">{{I_CHAT}}<h3>WhatsApp itself</h3><p>Meta's terms say it is not built for healthcare confidentiality. Keep clinical details off chat.</p></div>
+    </div>
+    <details class="law rv"><summary>The law, honestly</summary><p>Pakistan has no data protection act in force; the bill is still a draft as of December 2026. Meanwhile we follow the August 2025 National CERT advisory. Your clinic stays responsible for its provincial healthcare commission registration and the PMDC Code of Ethics.</p></details>
+  </div>
+</section>
+<section class="sec p-m" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="head"><h2 id="h-faq" class="split">Questions clinics ask us.</h2></div>
+    <div class="fchips" role="group" aria-label="Filter questions">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-f="tool" aria-pressed="false">The tool</button>
+      <button class="chip" type="button" data-f="data" aria-pressed="false">Data and staff</button>
+      <button class="chip" type="button" data-f="price" aria-pressed="false">Price and results</button>
+    </div>
+    <div class="faq" id="faqList">
+      <details class="q rv" data-g="tool"><summary>Do I have to learn new software?</summary><p>No. We set it up and run it. Your staff only read and approve messages on their phone.</p></details>
+      <details class="q rv" data-g="tool"><summary>Can you automate something besides WhatsApp?</summary><p>Often yes: reports, follow-up lists and repeat paperwork. Tell us the task and we will say honestly if it is worth automating.</p></details>
+      <details class="q rv" data-g="tool"><summary>Does Chairside use AI?</summary><p>Yes, where it helps: drafting and sorting. It works from your approved answer book. A person decides what is sent, and medical questions go to the dentist.</p></details>
+      <details class="q rv" data-g="tool"><summary>What if a prepared reply is wrong?</summary><p>Staff edit or discard it. Drafts sometimes misread a message, which is why nothing is sent unapproved.</p></details>
+      <details class="q rv" data-g="tool"><summary>Does it connect to my clinic software?</summary><p>Depends on the software. We say on the first call whether we can connect.</p></details>
+      <details class="q rv" data-g="data"><summary>Who can see patient messages?</summary><p>Your staff, each with their own login.</p></details>
+      <details class="q rv" data-g="price"><summary>How much does it cost?</summary><p>It depends on your clinic. Message us for a written quote after a short call.</p></details>
+      <details class="q rv" data-g="price"><summary>Will it reduce no-shows or bring more patients?</summary><p>We do not promise that. Results depend on your patients and your team. Judge it on your own numbers.</p></details>
+    </div>
+  </div>
+</section>
+<section class="sec dark p-w" id="contact" aria-labelledby="h-contact">
+  <i class="orb o1" aria-hidden="true"></i><i class="orb o3" aria-hidden="true"></i>
+  <div class="wrap contact">
+    <div>
+      <h2 id="h-contact" class="split">Tell us which job eats your team's day.</h2>
+      <p class="lead rv" style="margin-top:20px">On a short call we look at how your clinic runs and tell you honestly if automation will help.</p>
+      <div class="cta rv"><a class="btn btn-wa pulse mag" href="{{WA}}" rel="noopener" target="_blank">{{WA_ICON}}<span>Chat with us: 0315 2552692</span></a></div>
+      <ol class="next rv" aria-label="What happens next"><li>You message us. Free, no obligation.</li><li>A short call about how your clinic runs.</li><li>A written quote. Nothing starts until you agree.</li></ol>
+    </div>
+    <form class="form rv" id="leadForm" novalidate>
+      <div class="field"><label for="f-clinic">Clinic name</label><input id="f-clinic" name="clinic" required minlength="2" maxlength="120" autocomplete="organization"></div>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="contact" required minlength="2" maxlength="80" autocomplete="name"></div>
+      <div class="field"><label for="f-wa">WhatsApp number</label><input id="f-wa" name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx" pattern="[0-9+ ()\-]{10,20}"></div>
+      <div class="field"><label for="f-city">City <span>(optional)</span></label><input id="f-city" name="city" maxlength="60" autocomplete="address-level2"></div>
+      <div class="field full"><label for="f-chairs">Number of chairs <span>(optional)</span></label><select id="f-chairs" name="chairs"><option value="">Choose</option><option>1</option><option>2-3</option><option>4-5</option><option>6+</option></select></div>
+      <div class="field full"><label for="f-msg">Which task takes most time? <span>(optional)</span></label><textarea id="f-msg" name="message" maxlength="1500" placeholder="Which task takes most of your team's time? No patient details, please."></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <label class="check full"><input type="checkbox" name="consent" required><span>I agree that Chairside may contact me on this WhatsApp number about this enquiry. See the <a href="{{PRIVACY}}">privacy policy</a>.</span></label>
+      <div class="full"><button class="btn btn-ink" type="submit" style="width:100%">Send my details</button><p class="note" style="margin-top:12px">Free first call. No obligation. Please send no patient details.</p></div>
+      <p class="status full" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+{{FOOTER}}
+<script src="{{JS}}" defer></script>
+</body>
+</html>
